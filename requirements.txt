@@ -1,15 +1,11 @@
-# Option 1: Older versions that are compatible with each other
-streamlit
-openai
-llama-index-core
-llama-index-llms-openai
-llama-index-embeddings-openai
-python-dotenv
+# Production dependencies with version ranges for stability
+# Updated versions that are tested and compatible
 
-# Option 2: Latest versions (commented out)
-# streamlit==1.32.0
-# openai==1.12.0
-# llama-index-core==0.10.27
-# llama-index-llms-openai==0.1.14
-# llama-index-embeddings-openai==0.1.9
-# python-dotenv==1.0.0
+# Web framework
+streamlit>=1.32.0,<2.0.0
+
+# AI/ML libraries
+openai>=1.12.0,<2.0.0
+llama-index-core>=0.10.27,<0.11.0
+llama-index-llms-openai>=0.1.14,<0.2.0
+llama-index-embeddings-openai>=0.1.9,<0.2.0
